@@ -30,12 +30,11 @@ TUI 2: Real-time WebSocket header/XOR unmasking log viewer and multi-threaded ab
 
 # Project Structure
 
-.
-├── main.py          # Entrypoint, HTTP route table, embedded web TUI, and ab benchmark runner
-├── server.py        # ReactorServer event loop, socket I/O callbacks, and state dispatch
-├── http_parser.py   # HTTP/1.1 request/response parser, chunked transfer decoder, HTTPRequest
-├── websocket.py     # RFC 6455 frame encoder/decoder and XOR unmasking engine
-└── run.sh           # Startup and automated curl verification script
+main.py          # Entrypoint, HTTP route table, embedded web TUI, and ab benchmark runner
+server.py        # ReactorServer event loop, socket I/O callbacks, and state dispatch
+http_parser.py   # HTTP/1.1 request/response parser, chunked transfer decoder, HTTPRequest
+websocket.py     # RFC 6455 frame encoder/decoder and XOR unmasking engine
+run.sh           # Startup and automated curl verification script
 
 
 # Requirements
